@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#026 Amazon Price Tracker Demo</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#f2a541"/><path d="M12 40a22 22 0 0 0 34 6" fill="none" stroke="#17242c" stroke-width="4" stroke-linecap="round"/><path d="M47 36l1 11-10-3" fill="#17242c"/><text x="20" y="34" font-size="24" font-weight="bold" fill="#17242c" font-family="Arial">₹</text></svg>
+<div><span class="tag">#026 · Intermediate</span><h1>Amazon Price Tracker Demo</h1><div>Track sample prices, set a target, simulate a price check.</div></div></header>
+<main>
+<p class="demo">DEMO ONLY — sample products and invented prices. This page does not connect to Amazon, scrape any site, or send real alerts. It is not affiliated with Amazon.</p>
+<section class="panel"><div class="row"><h2 style="margin:0;flex:1">Tracked products (sample)</h2>
+<button id="tickBtn">Simulate 1 day price check</button><button id="resetBtn" class="alt">Reset demo data</button></div>
+<p id="dayInfo"></p><div class="grid" id="grid"></div><div id="empty" class="empty" hidden>No products tracked. Add one below or reset the demo data.</div></section>
+<section class="panel" id="detail"><h2 id="dName">Select a product</h2>
+<div class="stats"><div>Current (demo)<b id="dCur">—</b></div><div>Lowest seen<b id="dLow">—</b></div>
+<div>Highest seen<b id="dHigh">—</b></div><div>Change 30d<b id="dChg">—</b></div></div>
+<canvas id="chart" width="900" height="230" aria-label="Price history chart"></canvas><p id="chartAlt"></p>
+<form id="targetForm"><label>Target price (₹)<input id="target" type="number" min="1" step="1"></label>
+<button type="submit" id="targetBtn">Set target alert (simulated)</button>
+<button type="button" id="delBtn" class="alt">Stop tracking</button></form>
+<p id="targetInfo"></p></section>
+<section class="panel"><h2>Add a product to track (demo)</h2><p id="msg" role="alert"></p>
+<form id="addForm"><label>Product name<input id="aName" type="text" placeholder="e.g. Bluetooth Speaker"></label>
+<label>Starting price (₹)<input id="aPrice" type="number" min="1"></label>
+<label>Target price (₹, optional)<input id="aTarget" type="number" min="1"></label>
+<button type="submit" id="addBtn">Add product</button></form></section>
+<section class="panel"><h2>Simulated alerts</h2><ul id="alerts"></ul><p id="noAlerts" class="empty">No alerts yet. Set a target, then simulate a price check.</p></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
